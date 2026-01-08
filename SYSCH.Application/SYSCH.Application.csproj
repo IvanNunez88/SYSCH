@@ -12,8 +12,4 @@
   <ItemGroup>
     <ProjectReference Include="..\SYSCH.Domain\SYSCH.Domain.csproj" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Contract\Persistences\" />
-    <Folder Include="Features\" />
-  </ItemGroup>
 </Project>

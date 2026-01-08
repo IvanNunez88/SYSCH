@@ -20,3 +20,4 @@
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Domain/obj/Debug/net9.0/refint/SYSCH.Domain.dll
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Domain/obj/Debug/net9.0/SYSCH.Domain.pdb
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Domain/obj/Debug/net9.0/ref/SYSCH.Domain.dll
+/Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Domain/obj/Debug/net9.0/SYSCH.Domain.sourcelink.json

@@ -204,3 +204,4 @@
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.API/obj/Debug/net9.0/SYSCH.API.genruntimeconfig.cache
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.API/obj/Debug/net9.0/ref/SYSCH.API.dll
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.API/bin/Debug/net9.0/MediatR.Extensions.Microsoft.DependencyInjection.dll
+/Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.API/obj/Debug/net9.0/SYSCH.API.sourcelink.json

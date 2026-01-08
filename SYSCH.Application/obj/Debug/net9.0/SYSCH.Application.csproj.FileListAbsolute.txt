@@ -28,3 +28,4 @@
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Application/obj/Debug/net9.0/refint/SYSCH.Application.dll
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Application/obj/Debug/net9.0/SYSCH.Application.pdb
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Application/obj/Debug/net9.0/ref/SYSCH.Application.dll
+/Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Application/obj/Debug/net9.0/SYSCH.Application.sourcelink.json

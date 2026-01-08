@@ -32,3 +32,4 @@
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Infrastructure/obj/Debug/net9.0/refint/SYSCH.Infrastructure.dll
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Infrastructure/obj/Debug/net9.0/SYSCH.Infrastructure.pdb
 /Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Infrastructure/obj/Debug/net9.0/ref/SYSCH.Infrastructure.dll
+/Users/ivannunezfrayre/Desktop/MAC/SYSCH/BACK/SYSCH/SYSCH.Infrastructure/obj/Debug/net9.0/SYSCH.Infrastructure.sourcelink.json

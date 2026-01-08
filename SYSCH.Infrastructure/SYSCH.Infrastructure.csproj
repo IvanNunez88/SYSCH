@@ -15,7 +15,4 @@
     <ProjectReference Include="..\SYSCH.Application\SYSCH.Application.csproj" />
     <ProjectReference Include="..\SYSCH.Domain\SYSCH.Domain.csproj" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Repository\" />
-  </ItemGroup>
 </Project>
