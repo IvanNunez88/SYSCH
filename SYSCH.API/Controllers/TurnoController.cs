@@ -15,4 +15,10 @@ public class TurnoController(IMediator _mediator) : ControllerBase
         return Ok(await _mediator.Send(new GetAllTurnoQuery()));
     }
 
+    [HttpGet("ListaCatTurno")]
+    public async Task<IActionResult> ListaCatTurno()
+    {
+        return Ok(await _mediator.Send(new GetAllCatTurnoQuery()));
+    }
+
 }

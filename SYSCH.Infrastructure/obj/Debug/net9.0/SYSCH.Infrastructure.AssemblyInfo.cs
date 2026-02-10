@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SYSCH.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9cba0b7ae7ea60bc552330ed493ec4d991547131")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5dc5efe136466efc7c8fe2a097d253cd165c413c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SYSCH.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SYSCH.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

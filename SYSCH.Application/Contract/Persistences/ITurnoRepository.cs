@@ -7,4 +7,5 @@ public interface ITurnoRepository
     public Task<bool> Add();
     public Task<bool> Update();
     public Task<IEnumerable<DtoConsulTurno>> GetAllTurnos();
+    public Task<IEnumerable<DtoCatTurno>> GetCatTurnos();
 }
